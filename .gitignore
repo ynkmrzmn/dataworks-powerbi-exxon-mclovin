@@ -1,0 +1,35 @@
+# Competition data belongs to the organisers and is not shared (see data/README.md).
+# The six grid workbooks are also too big for GitHub (250-330 MB each, limit 100 MB).
+data/*
+!data/README.md
+*Introduction*.xlsx
+*Field*Production*.xlsx
+*Template*Deliverable.xlsx
+*Train*Cases*.xlsx
+*Validation*Cases*.xlsx
+*Test*Cases*.xlsx
+~$*
+*.zip
+
+# outputs/ keeps the results of the submitted run. These are rebuilt by run_all.py and not kept:
+# copies of the input data, backups, and half-saved files.
+outputs/cases_quarterly.csv
+outputs/field_quarterly.csv
+outputs/field_next_quarter.csv
+outputs/backup/
+outputs/*.saving*
+
+# Trained models, rebuilt by run_all.py (and a .joblib file from someone else can run code when loaded)
+models/
+*.joblib
+
+# Python and test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Editor and Windows files
+.vscode/
+Thumbs.db
+desktop.ini

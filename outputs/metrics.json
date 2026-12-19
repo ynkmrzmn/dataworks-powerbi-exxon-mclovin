@@ -1,0 +1,190 @@
+{
+  "grid_cases_read": 100,
+  "grid_cases_missing": [],
+  "grid_checks_passed": true,
+  "oil_pore_volume_per_poro": 129421914.78521836,
+  "oil_pore_volume_cv": 4.098872444334765e-10,
+  "grid_active_cells": 42512,
+  "grid_fingerprint": [
+    [
+      "03 Train Cases 1.xlsx",
+      331199004,
+      1791817020
+    ],
+    [
+      "04 Train Cases 2.xlsx",
+      331269366,
+      1791817028
+    ],
+    [
+      "05 Train Cases 3.xlsx",
+      331238475,
+      1791817038
+    ],
+    [
+      "06 Train Cases 4.xlsx",
+      165657170,
+      1791817044
+    ],
+    [
+      "07  Validation Cases.xlsx",
+      248405728,
+      1791817052
+    ],
+    [
+      "08 Test Cases.xlsx",
+      248423433,
+      1791817060
+    ],
+    [
+      "01 Introduction.xlsx",
+      29827,
+      1791823576
+    ]
+  ],
+  "step_finished": {
+    "0": 1792135871.6378002,
+    "1": 1792135912.455418,
+    "2": 1792135951.4123223,
+    "3": 1792135963.7876196,
+    "4": 1792136021.5108323,
+    "5": 1792136028.1854262
+  },
+  "step_inputs": {
+    "0": {
+      "config.py": "38502fed1032786f",
+      "01 Introduction.xlsx": "7bbff0e650d0294a"
+    },
+    "1": {
+      "config.py": "38502fed1032786f",
+      "01 Introduction.xlsx": "7bbff0e650d0294a",
+      "02 Field Production.xlsx": "76761608f8da5dbb"
+    },
+    "2": {
+      "config.py": "38502fed1032786f"
+    },
+    "3": {
+      "config.py": "38502fed1032786f"
+    },
+    "4": {
+      "config.py": "38502fed1032786f",
+      "09 Template Deliverable.xlsx": "a5ea43242f6cc7fb"
+    },
+    "5": {
+      "config.py": "38502fed1032786f"
+    }
+  },
+  "best_given_case": 76,
+  "best_given_case_mismatch": 0.027468904837808936,
+  "field_oil_cum_hist": 38378316.9705693,
+  "field_water_cum_hist": 12814432.2830691,
+  "field_gas_cum_hist": 13942537.324,
+  "history_end": "2008-01-01",
+  "backtest_val": {
+    "oil_2004": [
+      0.0394,
+      0.0397
+    ],
+    "oil_2005": [
+      0.0681,
+      0.0225
+    ],
+    "oil_2006": [
+      0.1029,
+      0.002
+    ],
+    "liquid_2004": [
+      0.0321,
+      0.1014
+    ],
+    "liquid_2005": [
+      0.0586,
+      0.0179
+    ],
+    "liquid_2006": [
+      0.1048,
+      0.02
+    ]
+  },
+  "backtest_test": {
+    "2004": [
+      0.0376,
+      0.0997
+    ],
+    "2005": [
+      0.0595,
+      0.0242
+    ],
+    "2006": [
+      0.1035,
+      0.0242
+    ]
+  },
+  "error_scale": 1.75,
+  "calibration_val": {
+    "1.0": 0.656,
+    "1.25": 0.667,
+    "1.5": 0.689,
+    "1.75": 0.8,
+    "2.0": 0.822,
+    "2.5": 0.856
+  },
+  "coverage_test_before": 0.633,
+  "coverage_test_after": 0.789,
+  "coverage_test_oil": 0.844,
+  "coverage_test_water": 0.733,
+  "proxy_model": "Gaussian Process",
+  "proxy_val_rf": 0.007074705991178595,
+  "proxy_val_gp": 0.002308330471849944,
+  "proxy_test": 0.0025768981295581435,
+  "match_best": 0.025360810085675048,
+  "match_worst_of_10": 0.026178361620521173,
+  "given_case_best": 0.026901654900838425,
+  "knob_influence": {
+    "fault_trans": 0.0,
+    "poro_mult": 0.6648,
+    "perm_mult": 0.3015,
+    "aquifer_pv": 0.0338
+  },
+  "late_oil_bias": 0.07041701479825972,
+  "late_water_bias": -0.05593288598533802,
+  "forecast_start_mode": "observed",
+  "ensemble_mode": "paired",
+  "forecast_path_count": 900,
+  "extra_oil_low": 12.638615756504892,
+  "extra_oil_mid": 19.570133297337733,
+  "extra_oil_high": 29.45179344998008,
+  "anchored_extra_oil": 15.608915342609317,
+  "anchored_percentile": 0.35555555555555557,
+  "extrapolation_from": "2008-10-01",
+  "extrapolation_share": 0.975,
+  "econ_water_cut_limit": 0.9285714285714286,
+  "liquid_cap": 12993.041000000001,
+  "forecast_start": "2008-04-01",
+  "forecast_end": "2028-01-01",
+  "april_holdout": {
+    "oil": {
+      "predicted": 5133.33733161039,
+      "actual": 5066.679,
+      "error_pct": 1.3156217634941887,
+      "covered": true
+    },
+    "water": {
+      "predicted": 7850.11896477178,
+      "actual": 7926.362,
+      "error_pct": 0.961891914956949,
+      "covered": true
+    }
+  },
+  "library_versions": {
+    "python": "3.13.15",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "openpyxl": "3.1.5",
+    "joblib": "1.6.0",
+    "python-calamine": "0.8.3"
+  }
+}
