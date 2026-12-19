@@ -6,6 +6,10 @@ We used machine learning to history-match a real oil field against 100 reservoir
 forecast its oil, water and gas production every quarter from April 2008 to January 2028, with a
 calibrated uncertainty range. The results are presented in an interactive Power BI dashboard.
 
+![Power BI dashboard: overview page](docs/images/dashboard_overview.png)
+
+The presentation is in [`docs/DataWorks2026_slides.pdf`](docs/DataWorks2026_slides.pdf).
+
 ## Key results
 
 | | |
@@ -39,6 +43,8 @@ Desktop). It has five pages:
 | Scenarios | The 10 forecast scenarios, with a slicer, water cut and a summary table |
 | History Match | Real field vs the 10 history matches, what controls production, field operations |
 | Economics | Oil price and lifting cost sliders, the economic water-cut limit and margin per scenario |
+
+![Power BI dashboard: economics page, with the oil price slider at USD 55](docs/images/dashboard_economics.png)
 
 Some of the DAX behind it:
 
@@ -122,7 +128,8 @@ because real trends shift more than recent history suggests.
 │   ├── 09_Template_Deliverable_COMPLETED.xlsx   the 10 forecast cases (gas, oil, water)
 │   ├── charts/                                  charts used in the presentation
 │   └── *.csv, metrics.json                      tables behind the dashboard, run summary
-└── dashboard/                            Power BI dashboard (.pbix)
+├── dashboard/                            Power BI dashboard (.pbix)
+└── docs/                                 presentation slides and dashboard screenshots
 ```
 
 ## Running it yourself
